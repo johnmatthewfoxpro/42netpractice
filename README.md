@@ -68,8 +68,14 @@ This launches a local web server and opens the NetPractice training interface in
 - https://www.aelius.com/njh/subnet_sheet.html
 - https://subnetipv4.com/
 
-## AI Usage
+## References Studied
+- TCP/IP addressing: Understanding IPv4 addresses and how they identify devices on a network.
+- Subnet masks: Identifying network and host portions of an IP address.
+- CIDR notation: Understanding prefix lengths such as /24 and how they determine network sizes.
+- Network and broadcast addresses: Understanding the first and last reserved addresses in a subnet.
+- Default gateways: Understanding how devices communicate with networks outside their local subnet.
 
+## AI Usage
 AI tools were used as a learning and documentation assistant throughout this project.
 
 Their use included:
